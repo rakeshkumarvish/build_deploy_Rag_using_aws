@@ -1,0 +1,1 @@
+deploying RAG APPLICATION using AWS(AWS ECR,AWS LAMDA),langchain, huggingface,docker
